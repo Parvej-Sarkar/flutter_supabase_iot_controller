@@ -3,8 +3,7 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 
 const DEVICE_ID = "home_01";
 
-const OWNER_USER_ID =
-  "efc6a394-b6f9-4bf9-bd7e-e0f01807d2a0";
+const OWNER_USER_ID = "a9fc20ee-312d-44f6-8818-e0cdc223300a";
 
 Deno.serve(async (req: Request) => {
   if (req.method !== "GET") {
